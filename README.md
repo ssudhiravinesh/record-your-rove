@@ -1,4 +1,4 @@
-# Family Travel Tracker
+# Record Your Rove
 
 ## Overview
 This project is a web-based application designed to help families track the countries they have visited. It features an interactive world map that highlights visited locations for each family member. The application allows users to switch between different profiles, add new family members, and input countries they have traveled to, which are then persisted in a PostgreSQL database.
